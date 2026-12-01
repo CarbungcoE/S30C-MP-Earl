@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="S30C MP Earl.vcxproj" />
+  <Project Path="S30C MP Earl.vcxproj" Id="1b9f1348-46f5-40a3-8af0-d1c5d97993c3" />
 </Solution>

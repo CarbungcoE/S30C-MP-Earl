@@ -1,0 +1,2 @@
+^D:\CODING STUFF\LBYARCH\S30C MP EARL\ASSEM.ASM
+C:\nasm\nasm.exe -f win64 Assem.asm

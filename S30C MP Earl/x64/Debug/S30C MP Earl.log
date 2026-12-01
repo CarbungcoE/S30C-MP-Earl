@@ -1,0 +1,4 @@
+﻿  Performing Custom Build Tools
+  See.c
+D:\Coding stuff\lbyarch\S30C MP Earl\See.c(6,2): warning C4013: 'asmhello' undefined; assuming extern returning int
+  S30C MP Earl.vcxproj -> D:\Coding stuff\lbyarch\S30C MP Earl\x64\Debug\S30C MP Earl.exe
