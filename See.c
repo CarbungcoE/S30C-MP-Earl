@@ -1,13 +1,13 @@
 #include<stdio.h>
 #include<stdlib.h> //for malloc
-extern void Assem();
+extern void accelerationComputation(int y, float (*carMatrix)[3], int* resultArray);
 
-//See.c is the first working version of the program
 int main() {
+	printf("This is for testing that the assembly-c interfacing works\n");
 	//counter for c non asm related stuff
 	int i;
 	//args
-	int y = 10;
+	int y = 3;
 	float (*carMatrix)[3] = malloc(y * sizeof(*carMatrix));
 	int* resultArray = malloc(y * sizeof(int));
 	//i'm not familiar with malloc so i just copied the malloc free thing online
@@ -38,6 +38,7 @@ int main() {
 	//assembly part
 	accelerationComputation(y, carMatrix, resultArray);
 
+	printf("Output:\n");
 	//print out resultArray
 	for (i = 0; i < y; i++) {
 		printf("%d\n", resultArray[i]);

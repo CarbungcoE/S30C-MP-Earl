@@ -1,8 +1,6 @@
-﻿  Performing Custom Build Tools
-  See.c
-D:\Coding stuff\lbyarch\S30C MP Earl\See.c(23,23): warning C4305: '=': truncation from 'double' to 'float'
-D:\Coding stuff\lbyarch\S30C MP Earl\See.c(27,23): warning C4305: '=': truncation from 'double' to 'float'
-D:\Coding stuff\lbyarch\S30C MP Earl\See.c(32,23): warning C4305: '=': truncation from 'double' to 'float'
-D:\Coding stuff\lbyarch\S30C MP Earl\See.c(33,23): warning C4305: '=': truncation from 'double' to 'float'
-D:\Coding stuff\lbyarch\S30C MP Earl\See.c(39,2): warning C4013: 'accelerationComputation' undefined; assuming extern returning int
+﻿  See test time.c
+D:\Coding stuff\lbyarch\S30C MP Earl\See test time.c(29,23): warning C4305: '=': truncation from 'double' to 'float'
+D:\Coding stuff\lbyarch\S30C MP Earl\See test time.c(33,23): warning C4305: '=': truncation from 'double' to 'float'
+D:\Coding stuff\lbyarch\S30C MP Earl\See test time.c(38,23): warning C4305: '=': truncation from 'double' to 'float'
+D:\Coding stuff\lbyarch\S30C MP Earl\See test time.c(39,23): warning C4305: '=': truncation from 'double' to 'float'
   S30C MP Earl.vcxproj -> D:\Coding stuff\lbyarch\S30C MP Earl\x64\Debug\S30C MP Earl.exe

@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:Assem.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See test time.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:See test time.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:See.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|D:\\Coding stuff\\lbyarch\\S30C MP Earl{001309F6-7DDF-4831-9AD2-1C8830031623}|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See test other vals.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|D:\\Coding stuff\\lbyarch\\S30C MP Earl{001309F6-7DDF-4831-9AD2-1C8830031623}|solutionrelative:See test other vals.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:Assem.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,41 +22,61 @@
       "DocumentGroups": [
         {
           "DockedWidth": 232,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
+            }
+          ]
+        },
+        {
+          "DockedWidth": 230,
+          "SelectedChildIndex": 1,
+          "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "See.c",
-              "DocumentMoniker": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c",
-              "RelativeDocumentMoniker": "See.c",
-              "ToolTip": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c",
-              "RelativeToolTip": "See.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Title": "See test other vals.c",
+              "DocumentMoniker": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See test other vals.c",
+              "RelativeDocumentMoniker": "See test other vals.c",
+              "ToolTip": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See test other vals.c",
+              "RelativeToolTip": "See test other vals.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-12-01T02:50:37.957Z",
+              "WhenOpened": "2026-12-02T07:20:20.179Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "See test time.c",
+              "DocumentMoniker": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See test time.c",
+              "RelativeDocumentMoniker": "See test time.c",
+              "ToolTip": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See test time.c",
+              "RelativeToolTip": "See test time.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-02T07:20:14.316Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             }
           ]
         },
         {
-          "DockedWidth": 168,
+          "DockedWidth": 106,
           "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Assem.asm",
               "DocumentMoniker": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm",
               "RelativeDocumentMoniker": "Assem.asm",
               "ToolTip": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm",
               "RelativeToolTip": "Assem.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwDYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-01T02:50:28.793Z",
               "EditorCaption": "",
