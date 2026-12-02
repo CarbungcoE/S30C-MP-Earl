@@ -82,3 +82,7 @@ Analysis:
 Assembly is unbelievably fast. For all 5 of the given test cases from the specs (10, 100, 1000, 10000), the average time taken (measured by time.h clock) was 0. It wasn't until 100000 did I see the program take an actually tangible amount of time.
 
 Though this was somewhat(?) expected; this program is O(N) since we just iterate through the loop given input size y - number of cars.
+
+
+# DEMO VIDEO:
+https://youtu.be/8nSTPxxlh4o
