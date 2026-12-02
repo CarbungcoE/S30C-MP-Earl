@@ -2,13 +2,14 @@
 #include<stdlib.h> //for malloc
 extern void Assem();
 
+//See.c is the first working version of the program
 int main() {
 	//counter for c non asm related stuff
 	int i;
 	//args
-	int y = 9;
+	int y = 10;
 	float (*carMatrix)[3] = malloc(y * sizeof(*carMatrix));
-	float* resultArray = malloc(y * sizeof(float));
+	int* resultArray = malloc(y * sizeof(int));
 	//i'm not familiar with malloc so i just copied the malloc free thing online
 
 	//populate carMatrix (I just copied the example input on canvas repeatedly) 
@@ -39,7 +40,7 @@ int main() {
 
 	//print out resultArray
 	for (i = 0; i < y; i++) {
-		printf("%f\n", resultArray[i]);
+		printf("%d\n", resultArray[i]);
 	}
 
 

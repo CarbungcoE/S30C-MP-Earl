@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:See.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:Assem.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1B9F1348-46F5-40A3-8AF0-D1C5D97993C3}|S30C MP Earl.vcxproj|solutionrelative:See.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,13 +26,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "See.c",
               "DocumentMoniker": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c",
               "RelativeDocumentMoniker": "See.c",
               "ToolTip": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\See.c",
               "RelativeToolTip": "See.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-12-01T02:50:37.957Z",
               "EditorCaption": "",
@@ -46,13 +46,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Assem.asm",
               "DocumentMoniker": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm",
               "RelativeDocumentMoniker": "Assem.asm",
               "ToolTip": "D:\\Coding stuff\\lbyarch\\S30C MP Earl\\Assem.asm",
               "RelativeToolTip": "Assem.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-01T02:50:28.793Z",
               "EditorCaption": "",
