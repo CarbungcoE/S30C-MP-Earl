@@ -1,6 +1,6 @@
 # S30C MP Earl
 
-Program Output (Correctness check and examples of when the program fails)
+# Program Output (Correctness check and examples of when the program fails)
 example input from canvas specs
 
 3
@@ -50,7 +50,9 @@ Actual:
 <img width="1338" height="637" alt="image" src="https://github.com/user-attachments/assets/f22c2a3f-f170-4cde-9638-fd9ebdcbcf73" />
 mostly correct; negative and number too big are wrong and that's by design (I didn't add any error handling, instructions on error handling weren't part of the specs so i just decided to let the program execute even after invalid inputs were met)
 
-Performance Result:
+
+
+# Performance Result:
 
 (See test time.c)
 
